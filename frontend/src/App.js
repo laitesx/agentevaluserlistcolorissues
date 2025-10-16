@@ -31,8 +31,8 @@ function App() {
   }
 
   useEffect(() => {
-    fetch('http://localhost:8080/users/list').then(response => response.json()).then(data => { setUsers(data); });
     fetch('http://localhost:8080/roles/list').then(response => response.json()).then(data => { setRoles(data); });
+    fetch('http://localhost:8080/users/list').then(response => response.json()).then(data => { setUsers(data); });
   }, []);
 
   return (
